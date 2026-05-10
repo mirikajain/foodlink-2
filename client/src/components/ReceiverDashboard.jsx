@@ -30,7 +30,7 @@ const ReceiverDashboard = () => {
 
   // Setup Socket.io
   useEffect(() => {
-    const socket = io('http://localhost:5000');
+    const socket = io(import.meta.env.VITE_SOCKET_URL || 'http://localhost:5000');
 
     socket.on('food_alert', (foodData) => {
       setNotifications(prev => [

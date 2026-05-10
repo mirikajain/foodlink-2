@@ -8,6 +8,7 @@ import Dashboard from './pages/Dashboard';
 import AddFood from './pages/AddFood';
 import Discover from './pages/Discover';
 import DeliveryBoard from './pages/DeliveryBoard';
+import AnalyticsDashboard from './pages/AnalyticsDashboard';
 
 const ProtectedRoute = ({ children }) => {
   const { user } = useAuth();
@@ -26,6 +27,7 @@ function App() {
           <Route path="/" element={<LandingPage />} />
           <Route path="/login" element={<Login />} />
           <Route path="/register" element={<Register />} />
+          <Route path="/analytics" element={<AnalyticsDashboard />} />
           <Route
             path="/dashboard/*"
             element={

@@ -8,3 +8,6 @@ router.post('/analyze-food', protect, analyzeFood);
 router.post('/chat', protect, chat);
 
 export default router;
+
+
+

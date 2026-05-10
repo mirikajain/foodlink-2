@@ -49,6 +49,7 @@ const LandingPage = () => {
               <a href="#features" className="text-gray-600 hover:text-green-500 transition-colors font-medium">Features</a>
               <a href="#how-it-works" className="text-gray-600 hover:text-green-500 transition-colors font-medium">How It Works</a>
               <a href="#impact" className="text-gray-600 hover:text-green-500 transition-colors font-medium">Impact</a>
+              <Link to="/analytics" className="text-gray-600 hover:text-green-500 transition-colors font-medium">Analytics</Link>
             </div>
             <div className="flex items-center space-x-4">
               <Link to="/login" className="text-gray-600 hover:text-green-500 font-medium transition-colors">
